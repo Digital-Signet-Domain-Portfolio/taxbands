@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[53266,["/_next/static/chunks/35f-6tk-j35_c.js","/_next/static/chunks/0c7qiw7g6tb7h.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","article",null,{"className":"shell-narrow","style":{"padding":"2rem 1.25rem 3rem"},"children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"style":{"marginTop":"1rem"},"children":["That page is not on taxbands.co.uk. Try the ",["$","a",null,{"href":"/","children":"2026/27 tax bands"}],", the ",["$","a",null,{"href":"/council/","children":"council tax bands"}]," or the ",["$","a",null,{"href":"/income/dividend-bands/","children":"dividend tax bands"}],"."]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"oNYznYzq7OdJk2c0aWORi"}
+4:null
